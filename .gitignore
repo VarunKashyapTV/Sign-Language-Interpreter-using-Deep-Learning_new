@@ -1,0 +1,47 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*.class
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Heavy datasets and generated pickles
+Code/gestures/
+Code/test_images
+Code/test_labels
+Code/train_images
+Code/train_labels
+Code/val_images
+Code/val_labels
+Code/full_img.jpg
+
+# Old model formats (keeping .keras)
+Code/*.h5
+
+Code/gestures_mp/
+Code/gestures/
+# captured data, generated datasets, trained models
+gestures_mp/
+gestures/
+*.npy
+train_*_mp
+test_*_mp
+val_*_mp
+*.keras
+*.h5
+*.db
+full_img.jpg
+
+*.jpg
+*.jpeg
+*.JPG
+*.JPEGvenv/
